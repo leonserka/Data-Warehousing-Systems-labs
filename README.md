@@ -1,16 +1,17 @@
 # Database & ETL Labs
 
-Completed exercises for Labs 1–3, including SQL solutions, sample data, and assignment documents.
+Completed exercises for Labs 1–4, including SQL solutions, sample data, and assignment documents.
 
 - **Lab 1 (`files_01`)** — Database setup, CSV/JSON/XML imports, staging, validation, and automation scripts.
 - **Lab 2 (`files_02`)** — File-based customer loading, ETL procedures, result checks, and additional exercises.
 - **Lab 3 (`files_03`)** — Sales data warehouse preparation and ETL procedures for customers, salespeople, and sales data.
+- **Lab 4 (`files_04`)** — AdventureWorks staging, SCD1/SCD2 dimensions, and a sales fact warehouse in PostgreSQL. Follow [the Lab 4 instructions](files_04/README.md) to prepare the source database and run the scripts in the separate `labdw` database required by the assignment.
 
 ## Usage
 
 Read the assignment documents in each folder, configure local file paths, and run the relevant setup and loading scripts. Follow the numbered script order where provided.
 
-All three labs build on the same PostgreSQL database, `lab01`. Run them in order.
+Labs 1–3 build on the same PostgreSQL database, `lab01`. Run them in order. Lab 4 uses a separate `labdw` database, as required by its assignment.
 
 ## PostgreSQL in VS Code
 

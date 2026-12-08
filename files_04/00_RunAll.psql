@@ -1,0 +1,17 @@
+-- Psql, baza labdw. Brojevi datoteka odgovaraju zadacima u Lab4.docx.
+\set ON_ERROR_STOP on
+\ir 03_CreateSchemas.sql
+\ir 04_CreateStagingTables.sql
+\ir 06_DimDate.sql
+\ir 07_CreateDimensionsAndFact.sql
+\ir 08_CreateLoadState.sql
+-- Svi pozivi punjenja izvrsavaju se u jednoj transakciji.
+BEGIN;
+\ir 09_LoadStaging.sql
+\ir 10_LoadDimSalesTerritory.sql
+\ir 11_LoadDimCustomer.sql
+\ir 12_LoadDimProductSCD2.sql
+\ir 13_CheckCounts.sql
+\ir 14_LoadFactSalesFull.sql
+COMMIT;
+\ir 14b_Provjera.sql
