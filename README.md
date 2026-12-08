@@ -1,11 +1,12 @@
 # Database & ETL Labs
 
-Completed exercises for Labs 1–4, including SQL solutions, sample data, and assignment documents.
+Completed exercises for Labs 1–5, including SQL solutions, sample data, and assignment documents.
 
 - **Lab 1 (`files_01`)** — Database setup, CSV/JSON/XML imports, staging, validation, and automation scripts.
 - **Lab 2 (`files_02`)** — File-based customer loading, ETL procedures, result checks, and additional exercises.
 - **Lab 3 (`files_03`)** — Sales data warehouse preparation and ETL procedures for customers, salespeople, and sales data.
 - **Lab 4 (`files_04`)** — AdventureWorks staging, SCD1/SCD2 dimensions, and a sales fact warehouse in PostgreSQL. Follow [the Lab 4 instructions](files_04/README.md) to prepare the source database and run the scripts in the separate `labdw` database required by the assignment.
+- **Labs 5a and 5b (`files_05`)** — Incremental sales staging, PostgreSQL change tracking, dimension updates, and four sales analyses. Follow [the Lab 5 instructions](files_05/README.md) using the existing `adventureworks2019` and `labdw` databases.
 
 ## Usage
 

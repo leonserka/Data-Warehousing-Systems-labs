@@ -1,0 +1,10 @@
+BEGIN;
+UPDATE ct.control SET enabled = false, minvalidversion = currentversion WHERE id = 1;
+ALTER TABLE sales.salesorderheader DISABLE TRIGGER lab5_ct;
+ALTER TABLE sales.salesorderdetail DISABLE TRIGGER lab5_ct;
+ALTER TABLE sales.salesterritory DISABLE TRIGGER lab5_ct;
+ALTER TABLE sales.customer DISABLE TRIGGER lab5_ct;
+ALTER TABLE person.person DISABLE TRIGGER lab5_ct;
+ALTER TABLE production.product DISABLE TRIGGER lab5_ct;
+COMMIT;
+SELECT * FROM ct.control;
